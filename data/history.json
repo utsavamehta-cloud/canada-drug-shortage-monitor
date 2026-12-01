@@ -134,5 +134,13 @@
   "no_end_pct": 58.2,
   "dup_pct": 9.8,
   "tier3": 29
+ },
+ {
+  "date": "2026-12-01",
+  "open": 1800,
+  "no_update_12m_pct": 49.9,
+  "no_end_pct": 58.6,
+  "dup_pct": 9.8,
+  "tier3": 25
  }
 ]
