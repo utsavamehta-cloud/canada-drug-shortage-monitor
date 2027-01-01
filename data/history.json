@@ -374,5 +374,13 @@
   "no_end_pct": 54.5,
   "dup_pct": 9.5,
   "tier3": 33
+ },
+ {
+  "date": "2027-01-01",
+  "open": 1857,
+  "no_update_12m_pct": 46.3,
+  "no_end_pct": 54.5,
+  "dup_pct": 9.5,
+  "tier3": 33
  }
 ]
